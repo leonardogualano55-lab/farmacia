@@ -1,182 +1,126 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<!-- Realizzato con ORBITA Skill © ORBITA — ORBITA-SK-2026-7Q4M -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Farmacia</title>
+<title>Farmacia: farmaci, servizi e ritiro ricette</title>
 <meta name="description" content="Farmaci, consigli e servizi per la salute. Scegli cosa ti serve e prenota il ritiro.">
-<meta name="theme-color" content="#00573B">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2300573B'/%3E%3Cpath d='M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='12' fill='%238EE67A'/%3E%3Cpath d='M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z' fill='%230B3B1E'/%3E%3C/svg%3E">
 <link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stile.css">
+<link rel="preload" href="img/farmacia-1.webp" as="image">
+<link rel="stylesheet" href="stile.css?v=2">
 </head>
 <body>
 <a class="salta" href="#servizi">Vai ai servizi</a>
-
-<header class="testata" id="testata">
-  <a class="marchio" href="#inizio" aria-label="Farmacia, inizio pagina">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 2h10v9h9v10h-9v9H11v-9H2V11h9z"/></svg>
-    <span>Farmacia</span>
-  </a>
+<header class="testata fascia">
+  <a class="marchio" href="#inizio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 2h10v9h9v10h-9v9H11v-9H2V11h9z"/></svg>Farmacia</a>
   <nav class="menu" id="menu" aria-label="Principale">
-    <a href="#servizi">Servizi</a>
-    <a href="#prenota">Ricette</a>
-    <a href="#reparti">Reparti</a>
-    <a href="#consigli">Consigli</a>
-    <a href="#domande">Domande</a>
-    <a href="#orari">Orari</a>
+    <a href="#servizi">Servizi</a><a href="#ricetta">Ricette</a><a href="#reparti">Reparti</a><a href="#consigli">Consigli</a><a href="#domande">Domande</a><a href="#orari">Orari</a>
   </nav>
-    <button class="apri-menu" id="apriMenu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <a class="tasto" href="#prenota">Prenota</a>
+  <button class="apri-menu" id="apriMenu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
 
 <main>
-<section class="film" id="inizio" aria-label="Presentazione">
-  <div class="scena">
-    <div class="quadro"><canvas id="lati" width="96" height="60" aria-hidden="true"></canvas><canvas id="tela" width="720" height="1280" role="img" aria-label="Si entra in farmacia dalla piazza, si attraversano gli scaffali e il magazzino, e si arriva al banco dal farmacista"></canvas></div>
-    <div class="titoli">
-      <div class="battuta"><h1>La tua farmacia di fiducia.</h1></div>
-      <div class="battuta"><h2>Tutto quello che ti serve.</h2></div>
-      <div class="battuta"><h2>Qui prepariamo le ricette.</h2></div>
-      <div class="battuta"><h2>Se manca, lo ordiniamo.</h2></div>
-      <div class="battuta"><h2>Parla con il farmacista.</h2></div>
-    </div>
-    <div class="dettagli">
-      <div class="battuta"><div><p>Farmaci, consigli e servizi per la salute. Siamo aperti dal lunedì al sabato.</p><div class="azioni"><a class="tasto" href="#prenota">Prenota il ritiro</a><a class="tasto tasto-vuoto" href="#servizi">Vedi i servizi</a></div></div></div>
-      <div class="battuta"><div><p>Farmaci, dermocosmesi, integratori, prodotti per i bambini e per gli animali di casa.</p></div></div>
-      <div class="battuta"><div><p>Dicci quando passi, così le trovi già pronte.</p></div></div>
-      <div class="battuta"><div><p>Di solito basta poco tempo. Ti avvisiamo noi quando è arrivato.</p></div></div>
-      <div class="battuta"><div><p>Porta la ricetta o fai una domanda. Per un consiglio non serve l'appuntamento.</p><div class="azioni"><a class="tasto" href="#prenota">Prenota il ritiro</a></div></div></div>
-    </div>
+<section class="apertura fascia" id="inizio">
+  <h1>La tua farmacia di fiducia</h1>
+  <p>Farmaci, consigli e servizi per la salute. Siamo aperti dal lunedì al sabato.</p>
+  <div class="azioni"><a class="tasto" href="#prenota">Prenota il ritiro</a><a class="filo" href="#servizi">Vedi i servizi</a></div>
+  <div class="capsule">
+    <div><img src="img/pillole.webp" width="1000" height="1778" alt="Capsule verdi e bianche"></div>
+    <div><img src="img/farmacista-scaffale.webp" width="720" height="1280" alt="Una farmacista controlla le confezioni sugli scaffali"></div>
+    <div><img src="img/farmacia-1.webp" width="1000" height="1778" alt="La farmacia, con il banco bianco, gli scaffali e la croce verde" fetchpriority="high"></div>
+    <div><img src="img/farmacista.webp" width="720" height="1280" alt="Il farmacista al banco"></div>
+    <div><img src="img/mani.webp" width="1000" height="1778" alt="Le mani del farmacista porgono una confezione"></div>
   </div>
 </section>
 
-<div class="nastro" id="nastro" aria-hidden="true"><p>Farmaci <i></i> Dermocosmesi <i></i> Vaccini <i></i> Integratori <i></i> Bambini <i></i> Veterinaria <i></i> Galenica <i></i> Analisi</p></div>
-
-<section class="servizi fascia" id="servizi">
-  <div class="capo">
-    <h2>I nostri servizi</h2>
-    <label class="cerca"><span>Cerca un servizio</span><input id="cerca" type="search" autocomplete="off"></label>
-  </div>
-  <div class="banco-servizi">
-    <div class="elenco" id="elenco" role="tablist" aria-label="Servizi" aria-orientation="vertical"></div>
-    <div class="scheda" id="scheda" role="tabpanel" tabindex="0" aria-live="polite"></div>
-  </div>
+<section class="fascia" id="servizi">
+  <h2>I nostri servizi</h2>
+  <div class="servizi" id="elenco"></div>
 </section>
 
-<section class="ritiro" id="ritiro" aria-label="Come funziona il ritiro">
+<section class="ritiro" id="ritiro">
   <div class="ritiro-scena fascia">
-    <div>
-      <h2>Il ritiro in tre passi</h2>
-      <ol class="passi" id="passi">
+    <h2>Il ritiro in tre passi</h2>
+    <div class="tubo-righe">
+      <div class="tubo" id="tubo" aria-hidden="true"><b>1</b><b>2</b><b>3</b></div>
+      <ol id="passi">
         <li><h3>Ci scrivi</h3><p>Ci dici cosa ti serve e quando passi.</p></li>
         <li><h3>Prepariamo tutto</h3><p>Cerchiamo il farmaco e lo mettiamo da parte. Se manca, lo ordiniamo.</p></li>
         <li><h3>Ritiri al banco</h3><p>Lo trovi pronto e, se hai dubbi, ne parliamo insieme.</p></li>
       </ol>
     </div>
-    <svg class="mondo" viewBox="0 0 600 600" aria-hidden="true"><g id="mondo">
-      <g><rect class="tel" x="170" y="60" width="260" height="480" rx="34"/><rect class="sch" x="186" y="76" width="228" height="448" rx="20"/>
-        <path class="bolla" d="M206 150h170a14 14 0 0 1 14 14v148a14 14 0 0 1-14 14H220a14 14 0 0 1-14-14z"/>
-        <path class="riga" pathLength="1" d="M226 180H366"/><path class="riga" pathLength="1" d="M226 204H346"/><path class="riga" pathLength="1" d="M226 228H316"/>
-        <path class="bolla risp" d="M246 352h130a14 14 0 0 1 14 14v36a14 14 0 0 1-14 14H232v-50a14 14 0 0 1 14-14z"/><path class="spunta2" pathLength="1" d="M292 384l14 14 28-30"/></g>
-      <g><path class="m" d="M60 782H540"/><path class="m" d="M60 900H540"/><path class="m" d="M60 1018H540"/><rect class="s" x="78" y="700" width="62" height="70" transform="translate(0 12)"/><rect class="s" x="170" y="700" width="74" height="52" transform="translate(0 30)"/><rect class="s" x="262" y="700" width="56" height="82" transform="translate(0 0)"/><rect class="s" x="354" y="700" width="70" height="60" transform="translate(0 22)"/><rect class="s" x="446" y="700" width="60" height="70" transform="translate(0 12)"/><rect class="s" x="78" y="818" width="56" height="52" transform="translate(0 30)"/><rect class="s" x="170" y="818" width="70" height="82" transform="translate(0 0)"/><rect class="s" x="354" y="818" width="62" height="70" transform="translate(0 12)"/><rect class="s" x="446" y="818" width="74" height="52" transform="translate(0 30)"/><rect class="s" x="78" y="936" width="60" height="82" transform="translate(0 0)"/><rect class="s" x="170" y="936" width="62" height="60" transform="translate(0 22)"/><rect class="s" x="262" y="936" width="74" height="70" transform="translate(0 12)"/><rect class="s" x="354" y="936" width="56" height="52" transform="translate(0 30)"/><rect class="s" x="446" y="936" width="70" height="82" transform="translate(0 0)"/></g>
-      <g><path class="banco" d="M40 1580H560V1630H40z"/><path class="banco2" d="M64 1630H536V1800H64z"/><path class="doghe" d="M88 1630V1800M112 1630V1800M136 1630V1800M160 1630V1800M184 1630V1800M208 1630V1800M232 1630V1800M256 1630V1800M280 1630V1800M304 1630V1800M328 1630V1800M352 1630V1800M376 1630V1800M400 1630V1800M424 1630V1800M448 1630V1800M472 1630V1800M496 1630V1800M520 1630V1800"/>
-        <path class="foglio-s" d="M150 1440h104v140H150z"/><path class="riga-s" d="M168 1468h68M168 1492h50M168 1516h60"/>
-        <circle class="tondo" cx="420" cy="1360" r="54"/><path class="spunta" pathLength="1" d="M394 1362l18 18 36-40"/></g>
-      <g id="pacco"><rect width="92" height="62"/><path d="M0 24h92"/></g>
-    </g></svg>
   </div>
 </section>
 
-<section class="prenota" id="prenota">
-  <div class="fascia prenota-dentro">
-    <div>
+<section class="fascia" id="prenota">
+  <div class="prenota">
+    <form id="modulo" novalidate>
       <h2>Prenota il ritiro</h2>
-      <p class="guida">Scegli cosa ti serve e quando passi. Il messaggio si scrive da solo: controllalo e invialo.</p>
-      <form id="modulo" novalidate>
-        <fieldset><legend>Di cosa hai bisogno?</legend><div class="scelte" id="tipi"></div></fieldset>
-        <fieldset><legend>Quando passi?</legend><div class="scelte" id="giorni"></div><div class="scelte" id="fasce"></div></fieldset>
-        <label class="campo"><span>Il tuo nome, se vuoi</span><input id="nome" type="text" autocomplete="given-name" maxlength="40"></label>
-      </form>
-    </div>
+      <fieldset><legend>Di cosa hai bisogno?</legend><div class="scelte" id="tipi"></div></fieldset>
+      <fieldset><legend>Quando passi?</legend><div class="scelte" id="giorni"></div><div class="scelte" id="fasce"></div></fieldset>
+      <label class="campo"><span>Il tuo nome, se vuoi</span><input id="nome" type="text" autocomplete="given-name" maxlength="40"></label>
+    </form>
     <div class="foglio">
-      <p class="foglio-titolo">Il tuo messaggio</p>
+      <h3>Il tuo messaggio</h3>
       <p class="foglio-testo" id="messaggio" aria-live="polite"></p>
-      <div class="azioni"><a class="tasto" id="whatsapp" target="_blank" rel="noopener">Apri WhatsApp</a><button class="tasto tasto-vuoto" id="copia" type="button">Copia il testo</button></div>
+      <div class="azioni"><a class="tasto" id="whatsapp" target="_blank" rel="noopener">Apri WhatsApp</a><button class="filo" id="copia" type="button">Copia il testo</button></div>
       <p class="nota">Non inviare foto, ricette, tessera sanitaria o altri documenti. Li vediamo insieme al banco.</p>
     </div>
   </div>
 </section>
 
-<section class="leggi" id="ricetta">
-  <div class="fascia leggi-dentro">
-    <div>
-      <h2>Come si legge la ricetta</h2>
-      <p class="guida">Tocca una voce e guarda dove si trova sul foglio.</p>
-      <div class="voci" id="voci" role="tablist" aria-label="Parti della ricetta" aria-orientation="vertical"></div>
-    </div>
-    <div class="carta" id="carta" aria-hidden="true">
-      <i class="mirino" id="mirino"></i>
-      <p class="carta-titolo">Ricetta medica <span>Esempio</span></p>
-      <div data-v="0" class="codice"><b></b><span>1300A 0000000000</span></div>
-      <div class="due"><div data-v="1"><small>Esenzione</small><span>Non esente</span></div><div data-v="4"><small>Data</small><span>16/12/2026</span></div></div>
-      <div data-v="2" class="farmaco"><small>Prescrizione</small><span>Principio attivo 500 mg</span><span>20 compresse</span></div>
-      <div class="due"><div data-v="3"><small>Quantità</small><span>1 confezione</span></div><div><small>Medico</small><span>Nome di esempio</span></div></div>
-    </div>
+<section class="fascia" id="reparti">
+  <h2 class="nascosto">Reparti</h2>
+  <div class="reparti" id="righeReparti"></div>
+</section>
+
+<section class="fascia" id="ricetta">
+  <div class="leggi">
+    <div class="leggi-testo"><h2>Come si legge la ricetta</h2><div id="spiega" aria-live="polite"><h3></h3><p></p></div></div>
+    <div class="carta" id="carta"><p>Ricetta medica <span>Esempio</span></p></div>
   </div>
 </section>
 
-<section class="reparti fascia" id="reparti">
-  <img src="film/f_0135.webp" width="720" height="1280" loading="lazy" alt="Gli scaffali illuminati della farmacia">
-  <div><h2>Reparti</h2><div class="cassettiera" id="cassettiera"></div></div>
+<section class="fascia noi" id="noi">
+  <h2>Un farmacista <span class="dentro" role="img" aria-label="Il farmacista al banco"></span> c'è sempre</h2>
+  <p>Per leggere un foglietto, capire una dose o decidere se è il caso di sentire il medico. Basta chiedere.</p>
 </section>
 
-<section class="armadio" id="armadietto">
-  <div class="fascia">
-    <div class="capo"><div><h2>L'armadietto di casa</h2><p class="guida">Tocca quello che hai già. Ti diciamo cosa manca.</p></div><p class="conto" id="conto" aria-live="polite"></p></div>
-    <div class="ante" id="ante"></div>
-    <button class="tasto" id="manca" type="button">Chiedi quello che manca</button>
+<section class="fascia" id="armadietto">
+  <div class="armadio">
+    <div class="foto"><img src="img/pillole-2.webp" width="1000" height="1778" alt="Capsule verdi e bianche viste dall'alto" loading="lazy"></div>
+    <div><h2>L'armadietto di casa</h2><p>Tocca quello che hai già. Ti diciamo cosa manca.</p></div>
+    <div class="cose" id="cose"></div>
+    <div class="armadio-giu"><p id="conto" aria-live="polite"></p><button class="tasto" id="manca" type="button">Chiedi quello che manca</button></div>
   </div>
 </section>
 
-<section class="noi" id="noi">
-  <div class="noi-scena fascia">
-    <div><h2>Un farmacista c'è sempre</h2><p class="guida">Per leggere un foglietto, capire una dose o decidere se è il caso di sentire il medico. Basta chiedere.</p></div>
-    <svg class="finestra" viewBox="0 0 600 600" role="img" aria-label="Il farmacista al banco"><defs><clipPath id="taglio"><path id="croce" d="M200 0H400V200H600V400H400V600H200V400H0V200H200z"/></clipPath></defs><image href="film/f_0631.webp" x="0" y="-170" width="600" height="1067" clip-path="url(#taglio)"/></svg>
-  </div>
+<section class="fascia" id="consigli">
+  <div class="capo"><h2>Consigli di stagione</h2><div class="stagioni" id="stagioni" role="tablist" aria-label="Stagione"></div></div>
+  <div class="foglie" id="foglie" role="tabpanel" aria-live="polite"></div>
+  <p class="nota">Sono indicazioni generali e non sostituiscono il parere del medico o del farmacista.</p>
 </section>
 
-<section class="consigli" id="consigli">
-  <div class="fascia">
-    <div class="capo"><h2>Consigli di stagione</h2><div class="stagioni" id="stagioni" role="tablist" aria-label="Stagione"></div></div>
-    <div class="foglie" id="foglie" role="tabpanel" aria-live="polite"></div>
-    <p class="nota">Sono indicazioni generali e non sostituiscono il parere del medico o del farmacista.</p>
-  </div>
+<section class="fascia" id="domande">
+  <div class="domande"><div class="foto"><img src="img/mani-2.webp" width="1000" height="1778" alt="Il farmacista porge una confezione sul banco" loading="lazy"></div><div><h2>Domande frequenti</h2><div id="risposte"></div></div></div>
 </section>
 
-<section class="domande fascia" id="domande">
-  <h2>Domande frequenti</h2>
-  <div class="cassettiera" id="risposte"></div>
-</section>
-
-<section class="orari fascia" id="orari">
-  <div>
-    <h2>Orari e contatti</h2>
-    <p class="stato" id="stato"></p>
-    <div class="azioni"><a class="tasto" href="https://www.google.com/maps/search/farmacia+di+turno" target="_blank" rel="noopener">Farmacie di turno vicino a te</a><a class="tasto tasto-vuoto" href="mailto:info@esempio.it">Scrivi una mail</a></div>
-    <p class="nota">In caso di emergenza chiama il 112.</p>
+<section class="fascia" id="orari">
+  <div class="orari">
+    <div class="foto"><img src="img/facciata.webp" width="720" height="1280" alt="La facciata della farmacia di sera" loading="lazy"></div>
+    <div class="orari-testo"><h2>Orari e contatti</h2><p class="stato"></p><table id="tabella"><caption class="nascosto">Orari di apertura</caption><tbody></tbody></table>
+      <div class="azioni"><a class="tasto" href="https://www.google.com/maps/search/farmacia+di+turno" target="_blank" rel="noopener">Farmacie di turno</a><a class="filo" href="mailto:info@esempio.it">Scrivi una mail</a></div><p>In caso di emergenza chiama il 112.</p></div>
   </div>
-  <table id="tabella"><caption class="nascosto">Orari di apertura</caption><tbody></tbody></table>
 </section>
 </main>
 
 <footer class="piede"><div class="fascia">
-  <p class="piede-nome"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 2h10v9h9v10h-9v9H11v-9H2V11h9z"/></svg>Farmacia</p>
-  <p>Sito dimostrativo: orari e contatti sono di esempio.</p>
-  <a href="#inizio">Torna all'inizio</a>
+  <p class="piede-nome" aria-hidden="true">Farmacia</p>
+  <div><p>Sito dimostrativo: orari e contatti sono di esempio.</p><a href="#inizio">Torna all'inizio</a></div>
 </div></footer>
-<script src="lib/lenis.min.js"></script>
-<script src="film.js"></script>
-<script src="sito.js"></script>
+<script src="sito.js?v=2"></script>
 </body>
 </html>
